@@ -1,0 +1,22 @@
+{
+  "app": "GHOST GAME TURBO",
+  "package": "br.com.gameturbo.app",
+  "channels": {
+    "estavel": {
+      "versionName": "11.2",
+      "versionCode": 1120,
+      "apk_url": "https://muse.ai/files/1463097270229506/1904243374049992/i5zkdefe5oaztaw0iof3rf0m/gameturbo1120.apk",
+      "sha256": "e4d523b6e38ccef1f516c42e856d1ab77198c35475fc60ff5be14982e8a757bd",
+      "size": 538350,
+      "notes": "11.2 otimizado leve, servidor fixo GitHub + reserva, pergunta Sim/Nao."
+    },
+    "dev": {
+      "versionName": "11.2",
+      "versionCode": 1120,
+      "apk_url": "https://muse.ai/files/1463097270229506/1904243374049992/i5zkdefe5oaztaw0iof3rf0m/gameturbo1120.apk",
+      "sha256": "e4d523b6e38ccef1f516c42e856d1ab77198c35475fc60ff5be14982e8a757bd",
+      "size": 538350,
+      "notes": "Canal Dev igual ao Estavel na 11.2."
+    }
+  }
+}
