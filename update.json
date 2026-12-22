@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "12.2",
-      "versionCode": 1220,
-      "apk_url": "https://muse.ai/files/1463097270229506/1706637427822010/z1u8ukdmrwxrahczrcrut2mz/gameturbo1220.apk",
-      "sha256": "1d651efdfcdb1826cae50a69ac7544604b1b29d6d8ef266ea02edd0a295c1723",
+      "versionName": "12.3",
+      "versionCode": 1230,
+      "apk_url": "https://muse.ai/files/1463097270229506/2382953842548093/9g6txs959u5bwtgfbh5ulsie/gameturbo1230.apk",
+      "sha256": "289aa5b5a9b84b8bc26164354a94b855c648c0f483cdc835e4176ba7a3892672",
       "size": 546542,
-      "notes": "12.2: entrada igual a sequencia do video - dragao de gelo grande surge no centro, baforada bate no meio e pecas do controle voam e encaixam reconstruindo. Animacoes ligadas/desligadas, toque pula. Resto igual 12.1."
+      "notes": "12.3: verificacao sem cache, aparece na hora. Resto igual 12.2."
     },
     "dev": {
-      "versionName": "12.2",
-      "versionCode": 1220,
-      "apk_url": "https://muse.ai/files/1463097270229506/1706637427822010/z1u8ukdmrwxrahczrcrut2mz/gameturbo1220.apk",
-      "sha256": "1d651efdfcdb1826cae50a69ac7544604b1b29d6d8ef266ea02edd0a295c1723",
+      "versionName": "12.3",
+      "versionCode": 1230,
+      "apk_url": "https://muse.ai/files/1463097270229506/2382953842548093/9g6txs959u5bwtgfbh5ulsie/gameturbo1230.apk",
+      "sha256": "289aa5b5a9b84b8bc26164354a94b855c648c0f483cdc835e4176ba7a3892672",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 12.2."
+      "notes": "Canal Dev igual ao Estavel na 12.3."
     }
   }
 }
