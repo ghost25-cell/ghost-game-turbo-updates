@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.3.1",
-      "versionCode": 1131,
-      "apk_url": "https://muse.ai/files/1463097270229506/1710306287493768/26nzh02c3vf9izm037za7pgs/gameturbo1131.apk",
-      "sha256": "f78c5d56e3dbd83c7bb9f9eecf584368b774bbf1fc5af1c29538ca7b86e45cb7",
+      "versionName": "11.3.2",
+      "versionCode": 1132,
+      "apk_url": "https://muse.ai/files/1463097270229506/2361631604635506/2pqv2g76uxjrfxvvkrmx151k/gameturbo1132.apk",
+      "sha256": "19868753b136f87ca9b22378fa52b9715b4039eae761048efaa14bee11dfbbaf",
       "size": 546542,
-      "notes": "11.3.1 Inicio sem piscar: refresh parcial atualiza so os valores reais, sem remontar cartoes."
+      "notes": "11.3.2: nenhum Guardian removido; THERMAL GUARDIAN e Aviso de calor visiveis em Calor, PING GUARDIAN em Internet."
     },
     "dev": {
-      "versionName": "11.3.1",
-      "versionCode": 1131,
-      "apk_url": "https://muse.ai/files/1463097270229506/1710306287493768/26nzh02c3vf9izm037za7pgs/gameturbo1131.apk",
-      "sha256": "f78c5d56e3dbd83c7bb9f9eecf584368b774bbf1fc5af1c29538ca7b86e45cb7",
+      "versionName": "11.3.2",
+      "versionCode": 1132,
+      "apk_url": "https://muse.ai/files/1463097270229506/2361631604635506/2pqv2g76uxjrfxvvkrmx151k/gameturbo1132.apk",
+      "sha256": "19868753b136f87ca9b22378fa52b9715b4039eae761048efaa14bee11dfbbaf",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 11.3.1."
+      "notes": "Canal Dev igual ao Estavel na 11.3.2."
     }
   }
 }
