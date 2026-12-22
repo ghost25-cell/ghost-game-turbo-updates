@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.9",
-      "versionCode": 1190,
-      "apk_url": "https://muse.ai/files/1463097270229506/1129691090076413/8jxzk7djj51fho2318vdeiz8/gameturbo1190.apk",
-      "sha256": "209b15c2c5b02699a7ce4f74625f4f2088a36ca080c9e386df7642b46a5ab0b0",
-      "size": 538350,
-      "notes": "11.9: modulo instalado pelo + fica igual antes - botaozinho ligar/desligar com Ativo/Desativado, quadradinhos WebUI/Acao/Servico detectados do ZIP de verdade, descricao, tamanho e Saiba mais em cada cartao de Meus modulos. Sessao automatica e Modulos limpo da 11.8 continuam."
+      "versionName": "12.0",
+      "versionCode": 1200,
+      "apk_url": "https://muse.ai/files/1463097270229506/4414568998677150/yctnjarkwaxv9twtz7tr3590/gameturbo1200.apk",
+      "sha256": "76729a4526d383aec7f9bb8abb42ff2b99ad124f7c5587ce4c81292cf2a5dca0",
+      "size": 542446,
+      "notes": "12.0: entrada nova - dragao de gelo solta o sopro e o controle neon monta em pecas de quebra-cabeca, na abertura e ao entrar no jogo. Funciona com animacoes do Android ligadas ou desligadas (tempo proprio), toque pula. Resto igual a 11.9."
     },
     "dev": {
-      "versionName": "11.9",
-      "versionCode": 1190,
-      "apk_url": "https://muse.ai/files/1463097270229506/1129691090076413/8jxzk7djj51fho2318vdeiz8/gameturbo1190.apk",
-      "sha256": "209b15c2c5b02699a7ce4f74625f4f2088a36ca080c9e386df7642b46a5ab0b0",
-      "size": 538350,
-      "notes": "Canal Dev igual ao Estavel na 11.9."
+      "versionName": "12.0",
+      "versionCode": 1200,
+      "apk_url": "https://muse.ai/files/1463097270229506/4414568998677150/yctnjarkwaxv9twtz7tr3590/gameturbo1200.apk",
+      "sha256": "76729a4526d383aec7f9bb8abb42ff2b99ad124f7c5587ce4c81292cf2a5dca0",
+      "size": 542446,
+      "notes": "Canal Dev igual ao Estavel na 12.0."
     }
   }
 }
