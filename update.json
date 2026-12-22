@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.4.1",
-      "versionCode": 1141,
-      "apk_url": "https://muse.ai/files/1463097270229506/1108309405555723/odazu7tuqwdcb7vpg1bayxfw/gameturbo1141.apk",
-      "sha256": "36332260e2dae79585e8b89505f94e04a3fa0c3ae56b03a5667a4f9c48928ea5",
+      "versionName": "11.5",
+      "versionCode": 1150,
+      "apk_url": "https://muse.ai/files/1463097270229506/1032910526553283/ha5p5hrowweybljx8jvdiwom/gameturbo1150.apk",
+      "sha256": "1069b1dd22f45eb137cf17b61be4d77daf57a7f1599827f3740428a0e6719221",
       "size": 546542,
-      "notes": "11.4.1: Inicio sem bolinha no tracinho da Suavidade e sem ponto no fim dos graficos da Inicio. Linha limpa, arrasto continua funcionando."
+      "notes": "11.5: barra inferior nova sem bolinha/circulo, traco ciano/roxo desliza seguindo o dedo no swipe. Atalhos do topo da Inicio removidos."
     },
     "dev": {
-      "versionName": "11.4.1",
-      "versionCode": 1141,
-      "apk_url": "https://muse.ai/files/1463097270229506/1108309405555723/odazu7tuqwdcb7vpg1bayxfw/gameturbo1141.apk",
-      "sha256": "36332260e2dae79585e8b89505f94e04a3fa0c3ae56b03a5667a4f9c48928ea5",
+      "versionName": "11.5",
+      "versionCode": 1150,
+      "apk_url": "https://muse.ai/files/1463097270229506/1032910526553283/ha5p5hrowweybljx8jvdiwom/gameturbo1150.apk",
+      "sha256": "1069b1dd22f45eb137cf17b61be4d77daf57a7f1599827f3740428a0e6719221",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 11.4.1."
+      "notes": "Canal Dev igual ao Estavel na 11.5."
     }
   }
 }
