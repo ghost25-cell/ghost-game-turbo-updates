@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.5",
-      "versionCode": 1150,
-      "apk_url": "https://muse.ai/files/1463097270229506/1032910526553283/ha5p5hrowweybljx8jvdiwom/gameturbo1150.apk",
-      "sha256": "1069b1dd22f45eb137cf17b61be4d77daf57a7f1599827f3740428a0e6719221",
+      "versionName": "11.6",
+      "versionCode": 1160,
+      "apk_url": "https://muse.ai/files/1463097270229506/1166081199550542/ztaiyyv36bwd0whekyjti880/gameturbo1160.apk",
+      "sha256": "5db58f6ad8d0a23d228d225badfcdb5db320a3c80b4601e0ab0efa0f8d542443",
       "size": 546542,
-      "notes": "11.5: barra inferior nova sem bolinha/circulo, traco ciano/roxo desliza seguindo o dedo no swipe. Atalhos do topo da Inicio removidos."
+      "notes": "11.6: barra inferior igual a foto escolhida, traco ciano/roxo bem embaixo na borda deslizando seguindo o dedo, sem bolinha."
     },
     "dev": {
-      "versionName": "11.5",
-      "versionCode": 1150,
-      "apk_url": "https://muse.ai/files/1463097270229506/1032910526553283/ha5p5hrowweybljx8jvdiwom/gameturbo1150.apk",
-      "sha256": "1069b1dd22f45eb137cf17b61be4d77daf57a7f1599827f3740428a0e6719221",
+      "versionName": "11.6",
+      "versionCode": 1160,
+      "apk_url": "https://muse.ai/files/1463097270229506/1166081199550542/ztaiyyv36bwd0whekyjti880/gameturbo1160.apk",
+      "sha256": "5db58f6ad8d0a23d228d225badfcdb5db320a3c80b4601e0ab0efa0f8d542443",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 11.5."
+      "notes": "Canal Dev igual ao Estavel na 11.6."
     }
   }
 }
