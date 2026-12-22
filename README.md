@@ -4,7 +4,7 @@ Otimizador gamer Android original do GHOST. Servidor de atualização do app: o 
 
 ## Especificações
 
-- **Versão atual:** 12.0 (versionCode 1200)
+- **Versão atual:** 12.1 (versionCode 1210)
 - **Pacote:** `br.com.gameturbo.app`
 - **Funciona em qualquer marca Android** (Samsung, Motorola, Xiaomi, Realme, Poco, Infinix e outras), dependendo do aparelho: cada celular mostra suas próprias especificações reais (tela Hz máxima, RAM, bateria, temperatura) ou oculta o que não dá pra medir. Sem número inventado: Hz de tela não é FPS.
 - **Só o APK já funciona.** Shizuku e AxManager são **opcionais** (extras): sem eles, o app funciona; com eles, destravam detecção de jogo de qualquer lugar e os módulos Guardians no AxManager.
