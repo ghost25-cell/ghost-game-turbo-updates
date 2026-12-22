@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.3.2",
-      "versionCode": 1132,
-      "apk_url": "https://muse.ai/files/1463097270229506/2361631604635506/2pqv2g76uxjrfxvvkrmx151k/gameturbo1132.apk",
-      "sha256": "19868753b136f87ca9b22378fa52b9715b4039eae761048efaa14bee11dfbbaf",
+      "versionName": "11.4",
+      "versionCode": 1140,
+      "apk_url": "https://muse.ai/files/1463097270229506/2024199651582286/36odf8j7wkns2k9ivjiob9cg/gameturbo1140.apk",
+      "sha256": "4d88871ff46df68f06fc933fe47ff64baf950be13ef67d16e6e55c26ccfac70e",
       "size": 546542,
-      "notes": "11.3.2: nenhum Guardian removido; THERMAL GUARDIAN e Aviso de calor visiveis em Calor, PING GUARDIAN em Internet."
+      "notes": "11.4: Inicio nova igual a foto escolhida, anel Hz maximo/agora reais, grafico real RAM, Status da Sessao real. Sem numero inventado."
     },
     "dev": {
-      "versionName": "11.3.2",
-      "versionCode": 1132,
-      "apk_url": "https://muse.ai/files/1463097270229506/2361631604635506/2pqv2g76uxjrfxvvkrmx151k/gameturbo1132.apk",
-      "sha256": "19868753b136f87ca9b22378fa52b9715b4039eae761048efaa14bee11dfbbaf",
+      "versionName": "11.4",
+      "versionCode": 1140,
+      "apk_url": "https://muse.ai/files/1463097270229506/2024199651582286/36odf8j7wkns2k9ivjiob9cg/gameturbo1140.apk",
+      "sha256": "4d88871ff46df68f06fc933fe47ff64baf950be13ef67d16e6e55c26ccfac70e",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 11.3.2."
+      "notes": "Canal Dev igual ao Estavel na 11.4."
     }
   }
 }
