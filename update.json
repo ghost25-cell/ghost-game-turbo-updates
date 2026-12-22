@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.3",
-      "versionCode": 1130,
-      "apk_url": "https://muse.ai/files/1463097270229506/1886169389198528/jtjhse1e45mgagwzltea2l4o/gameturbo1130.apk",
-      "sha256": "05bfe8f8f34d8894e2c8d00c8e4a3022573e3f900547e717074cbbeddb0d44dd",
-      "size": 542446,
-      "notes": "11.3 Inicio nova igual a foto escolhida: CPU% real ou Hz maximo real, perfis, favoritos, suavidade slider, atalhos rapidos, sessao real."
+      "versionName": "11.3.1",
+      "versionCode": 1131,
+      "apk_url": "https://muse.ai/files/1463097270229506/1710306287493768/26nzh02c3vf9izm037za7pgs/gameturbo1131.apk",
+      "sha256": "f78c5d56e3dbd83c7bb9f9eecf584368b774bbf1fc5af1c29538ca7b86e45cb7",
+      "size": 546542,
+      "notes": "11.3.1 Inicio sem piscar: refresh parcial atualiza so os valores reais, sem remontar cartoes."
     },
     "dev": {
-      "versionName": "11.3",
-      "versionCode": 1130,
-      "apk_url": "https://muse.ai/files/1463097270229506/1886169389198528/jtjhse1e45mgagwzltea2l4o/gameturbo1130.apk",
-      "sha256": "05bfe8f8f34d8894e2c8d00c8e4a3022573e3f900547e717074cbbeddb0d44dd",
-      "size": 542446,
-      "notes": "Canal Dev igual ao Estavel na 11.3."
+      "versionName": "11.3.1",
+      "versionCode": 1131,
+      "apk_url": "https://muse.ai/files/1463097270229506/1710306287493768/26nzh02c3vf9izm037za7pgs/gameturbo1131.apk",
+      "sha256": "f78c5d56e3dbd83c7bb9f9eecf584368b774bbf1fc5af1c29538ca7b86e45cb7",
+      "size": 546542,
+      "notes": "Canal Dev igual ao Estavel na 11.3.1."
     }
   }
 }
