@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.7",
-      "versionCode": 1170,
-      "apk_url": "https://muse.ai/files/1463097270229506/1848041513078532/y3oj1zscsrujw34nyixbhzk5/gameturbo1170.apk",
-      "sha256": "dbdb623d0e729df2d9e92fedd50b0daf3eea4544933134a56c43845e9ef0d589",
-      "size": 534254,
-      "notes": "11.7: so organizacao e otimizacao por dentro, visual da 11.6 igualzinho (barra de vidro, traco ciano/roxo embaixo deslizando seguindo o dedo, sem bolinha). Menos redesenho, menos trabalho repetido e servicos mais leves."
+      "versionName": "11.8",
+      "versionCode": 1180,
+      "apk_url": "https://muse.ai/files/1463097270229506/1531883938886251/99pf8fbcffw3urmduriemrh5/gameturbo1180.apk",
+      "sha256": "ba1ef627a8cf76d6fec4a081beaefb8540236535a75ac89f2d2c227e99f7de0f",
+      "size": 538350,
+      "notes": "11.8: sessao automatica de verdade (entrou no jogo inicia, saiu encerra sozinha em 45 s) e Modulos limpo igual ao AxManager, com botao + pra instalar arquivo ZIP de qualquer modulo (Guardians, VOID ADB e outros) ou buscar no GitHub. Visual da 11.6/11.7 igual."
     },
     "dev": {
-      "versionName": "11.7",
-      "versionCode": 1170,
-      "apk_url": "https://muse.ai/files/1463097270229506/1848041513078532/y3oj1zscsrujw34nyixbhzk5/gameturbo1170.apk",
-      "sha256": "dbdb623d0e729df2d9e92fedd50b0daf3eea4544933134a56c43845e9ef0d589",
-      "size": 534254,
-      "notes": "Canal Dev igual ao Estavel na 11.7."
+      "versionName": "11.8",
+      "versionCode": 1180,
+      "apk_url": "https://muse.ai/files/1463097270229506/1531883938886251/99pf8fbcffw3urmduriemrh5/gameturbo1180.apk",
+      "sha256": "ba1ef627a8cf76d6fec4a081beaefb8540236535a75ac89f2d2c227e99f7de0f",
+      "size": 538350,
+      "notes": "Canal Dev igual ao Estavel na 11.8."
     }
   }
 }
