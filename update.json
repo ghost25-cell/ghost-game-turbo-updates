@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.4",
-      "versionCode": 1140,
-      "apk_url": "https://muse.ai/files/1463097270229506/2024199651582286/36odf8j7wkns2k9ivjiob9cg/gameturbo1140.apk",
-      "sha256": "4d88871ff46df68f06fc933fe47ff64baf950be13ef67d16e6e55c26ccfac70e",
+      "versionName": "11.4.1",
+      "versionCode": 1141,
+      "apk_url": "https://muse.ai/files/1463097270229506/1108309405555723/odazu7tuqwdcb7vpg1bayxfw/gameturbo1141.apk",
+      "sha256": "36332260e2dae79585e8b89505f94e04a3fa0c3ae56b03a5667a4f9c48928ea5",
       "size": 546542,
-      "notes": "11.4: Inicio nova igual a foto escolhida, anel Hz maximo/agora reais, grafico real RAM, Status da Sessao real. Sem numero inventado."
+      "notes": "11.4.1: Inicio sem bolinha no tracinho da Suavidade e sem ponto no fim dos graficos da Inicio. Linha limpa, arrasto continua funcionando."
     },
     "dev": {
-      "versionName": "11.4",
-      "versionCode": 1140,
-      "apk_url": "https://muse.ai/files/1463097270229506/2024199651582286/36odf8j7wkns2k9ivjiob9cg/gameturbo1140.apk",
-      "sha256": "4d88871ff46df68f06fc933fe47ff64baf950be13ef67d16e6e55c26ccfac70e",
+      "versionName": "11.4.1",
+      "versionCode": 1141,
+      "apk_url": "https://muse.ai/files/1463097270229506/1108309405555723/odazu7tuqwdcb7vpg1bayxfw/gameturbo1141.apk",
+      "sha256": "36332260e2dae79585e8b89505f94e04a3fa0c3ae56b03a5667a4f9c48928ea5",
       "size": 546542,
-      "notes": "Canal Dev igual ao Estavel na 11.4."
+      "notes": "Canal Dev igual ao Estavel na 11.4.1."
     }
   }
 }
