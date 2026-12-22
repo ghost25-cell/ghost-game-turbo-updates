@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "11.2.1",
-      "versionCode": 1121,
-      "apk_url": "https://muse.ai/files/1463097270229506/1208066074978230/tbi6fjprkm0v69p9ah7ffp3i/gameturbo1121.apk",
-      "sha256": "e2f42a4a7a741f46a11948c0a0549ad895f2a310f803863e68de82596fa2f585",
-      "size": 538350,
-      "notes": "11.2.1 otimizado leve, servidor fixo GitHub, pergunta Sim/Nao."
+      "versionName": "11.3",
+      "versionCode": 1130,
+      "apk_url": "https://muse.ai/files/1463097270229506/1886169389198528/jtjhse1e45mgagwzltea2l4o/gameturbo1130.apk",
+      "sha256": "05bfe8f8f34d8894e2c8d00c8e4a3022573e3f900547e717074cbbeddb0d44dd",
+      "size": 542446,
+      "notes": "11.3 Inicio nova igual a foto escolhida: CPU% real ou Hz maximo real, perfis, favoritos, suavidade slider, atalhos rapidos, sessao real."
     },
     "dev": {
-      "versionName": "11.2.1",
-      "versionCode": 1121,
-      "apk_url": "https://muse.ai/files/1463097270229506/1208066074978230/tbi6fjprkm0v69p9ah7ffp3i/gameturbo1121.apk",
-      "sha256": "e2f42a4a7a741f46a11948c0a0549ad895f2a310f803863e68de82596fa2f585",
-      "size": 538350,
-      "notes": "Canal Dev igual ao Estavel na 11.2.1."
+      "versionName": "11.3",
+      "versionCode": 1130,
+      "apk_url": "https://muse.ai/files/1463097270229506/1886169389198528/jtjhse1e45mgagwzltea2l4o/gameturbo1130.apk",
+      "sha256": "05bfe8f8f34d8894e2c8d00c8e4a3022573e3f900547e717074cbbeddb0d44dd",
+      "size": 542446,
+      "notes": "Canal Dev igual ao Estavel na 11.3."
     }
   }
 }
