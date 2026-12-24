@@ -5,7 +5,7 @@
     "estavel": {
       "versionName": "12.3",
       "versionCode": 1230,
-      "apk_url": "https://muse.ai/files/1463097270229506/2382953842548093/9g6txs959u5bwtgfbh5ulsie/gameturbo1230.apk",
+      "apk_url": "https://muse.ai/files/1463097270229506/1155441560821120/lqkuhxpj4y2peurm6kbu5iyo/gameturbo1230.apk",
       "sha256": "289aa5b5a9b84b8bc26164354a94b855c648c0f483cdc835e4176ba7a3892672",
       "size": 546542,
       "notes": "12.3: verificacao sem cache, aparece na hora. Resto igual 12.2."
@@ -13,7 +13,7 @@
     "dev": {
       "versionName": "12.3",
       "versionCode": 1230,
-      "apk_url": "https://muse.ai/files/1463097270229506/2382953842548093/9g6txs959u5bwtgfbh5ulsie/gameturbo1230.apk",
+      "apk_url": "https://muse.ai/files/1463097270229506/1155441560821120/lqkuhxpj4y2peurm6kbu5iyo/gameturbo1230.apk",
       "sha256": "289aa5b5a9b84b8bc26164354a94b855c648c0f483cdc835e4176ba7a3892672",
       "size": 546542,
       "notes": "Canal Dev igual ao Estavel na 12.3."
