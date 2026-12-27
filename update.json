@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "13.2",
-      "versionCode": 1320,
-      "apk_url": "https://muse.ai/files/1463097270229506/1185847217142665/192spz1ukrcg1ppd5luk0zmj/gameturbo1320.apk",
-      "sha256": "d1c60ff41e26115da15e9c83bb4e881f6e0ce88896c5cf1a6417536547ae615b",
+      "versionName": "13.3",
+      "versionCode": 1330,
+      "apk_url": "https://muse.ai/files/1463097270229506/40728921846755649/qxmsa2larsa25aq50uy19ipo/gameturbo1330.apk",
+      "sha256": "61e70b53ee661f2676de41316edebb60fbd86c51c198d0514d5d0ab14603937d",
       "size": 558830,
-      "notes": "13.2 Nova evolucao: 7 abas polidas uma por uma vs referencias, escolher jogo instalado, numeros reais ate 90 Hz."
+      "notes": "13.3: botao ATIVAR/DESATIVAR GAME TURBO de volta bem visivel no Inicio, com interruptor salvo; JOGAR mantido."
     },
     "dev": {
-      "versionName": "13.2",
-      "versionCode": 1320,
-      "apk_url": "https://muse.ai/files/1463097270229506/1185847217142665/192spz1ukrcg1ppd5luk0zmj/gameturbo1320.apk",
-      "sha256": "d1c60ff41e26115da15e9c83bb4e881f6e0ce88896c5cf1a6417536547ae615b",
+      "versionName": "13.3",
+      "versionCode": 1330,
+      "apk_url": "https://muse.ai/files/1463097270229506/40728921846755649/qxmsa2larsa25aq50uy19ipo/gameturbo1330.apk",
+      "sha256": "61e70b53ee661f2676de41316edebb60fbd86c51c198d0514d5d0ab14603937d",
       "size": 558830,
-      "notes": "13.2 Nova evolucao: 7 abas polidas uma por uma vs referencias, escolher jogo instalado, numeros reais ate 90 Hz."
+      "notes": "13.3: botao ATIVAR/DESATIVAR GAME TURBO de volta bem visivel no Inicio, com interruptor salvo; JOGAR mantido."
     }
   }
 }
