@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "13.3",
-      "versionCode": 1330,
-      "apk_url": "https://muse.ai/files/1463097270229506/40728921846755649/qxmsa2larsa25aq50uy19ipo/gameturbo1330.apk",
-      "sha256": "61e70b53ee661f2676de41316edebb60fbd86c51c198d0514d5d0ab14603937d",
+      "versionName": "13.4",
+      "versionCode": 1340,
+      "apk_url": "https://muse.ai/files/1463097270229506/1954634359236659/lioiiz9a4dt5dypflp0hihku/gameturbo1340.apk",
+      "sha256": "014d0ec44ab6b7af83bb7023968cda9f18cd8aaa71fe58c5ba5c115380ef8e26",
       "size": 558830,
-      "notes": "13.3: botao ATIVAR/DESATIVAR GAME TURBO de volta bem visivel no Inicio, com interruptor salvo; JOGAR mantido."
+      "notes": "13.4: Inicio igual referencia 8.0 - velocimetro grande com Hz real da tela (max 90 no A17), ATIVAR e JOGAR lado a lado, desempenho real sem FPS inventado."
     },
     "dev": {
-      "versionName": "13.3",
-      "versionCode": 1330,
-      "apk_url": "https://muse.ai/files/1463097270229506/40728921846755649/qxmsa2larsa25aq50uy19ipo/gameturbo1330.apk",
-      "sha256": "61e70b53ee661f2676de41316edebb60fbd86c51c198d0514d5d0ab14603937d",
+      "versionName": "13.4",
+      "versionCode": 1340,
+      "apk_url": "https://muse.ai/files/1463097270229506/1954634359236659/lioiiz9a4dt5dypflp0hihku/gameturbo1340.apk",
+      "sha256": "014d0ec44ab6b7af83bb7023968cda9f18cd8aaa71fe58c5ba5c115380ef8e26",
       "size": 558830,
-      "notes": "13.3: botao ATIVAR/DESATIVAR GAME TURBO de volta bem visivel no Inicio, com interruptor salvo; JOGAR mantido."
+      "notes": "13.4: Inicio igual referencia 8.0 - velocimetro grande com Hz real da tela (max 90 no A17), ATIVAR e JOGAR lado a lado, desempenho real sem FPS inventado."
     }
   }
 }
