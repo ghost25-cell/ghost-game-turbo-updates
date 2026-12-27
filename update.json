@@ -1,22 +1,22 @@
 {
-  "app": "GHOST GAME TURBO",
+  "app": "GAME TURBO",
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "13.0",
-      "versionCode": 1300,
-      "apk_url": "https://muse.ai/files/1463097270229506/2106986443302406/db3xrrgant897w4i420ne1td/gameturbo1300.apk",
-      "sha256": "6c913e9b1667526b99ef75ef0de55e8c6015400dd905c73bc37f76dd3ecea578",
-      "size": 546542,
-      "notes": "13.0 Nova evolucao: 7 abas azul-marinho/laranja modelo aprovado, funcoes mantidas."
+      "versionName": "13.1",
+      "versionCode": 1310,
+      "apk_url": "https://muse.ai/files/1463097270229506/1042059485045155/m4erkc0fy4ndffoz4b6fwlou/gameturbo1310.apk",
+      "sha256": "39258f19d67ee148b14d81428e972443680a7ed512d891bae5db7a9686dd8e47",
+      "size": 558830,
+      "notes": "13.1 Nova evolucao: layouts das 7 abas iguais as referencias (velocimetro Inicio, JOGAR laranja, cards), funcoes mantidas, numeros reais ate 90 Hz."
     },
     "dev": {
-      "versionName": "13.0",
-      "versionCode": 1300,
-      "apk_url": "https://muse.ai/files/1463097270229506/2106986443302406/db3xrrgant897w4i420ne1td/gameturbo1300.apk",
-      "sha256": "6c913e9b1667526b99ef75ef0de55e8c6015400dd905c73bc37f76dd3ecea578",
-      "size": 546542,
-      "notes": "13.0 Nova evolucao: 7 abas azul-marinho/laranja modelo aprovado, funcoes mantidas."
+      "versionName": "13.1",
+      "versionCode": 1310,
+      "apk_url": "https://muse.ai/files/1463097270229506/1042059485045155/m4erkc0fy4ndffoz4b6fwlou/gameturbo1310.apk",
+      "sha256": "39258f19d67ee148b14d81428e972443680a7ed512d891bae5db7a9686dd8e47",
+      "size": 558830,
+      "notes": "13.1 Nova evolucao: layouts das 7 abas iguais as referencias (velocimetro Inicio, JOGAR laranja, cards), funcoes mantidas, numeros reais ate 90 Hz."
     }
   }
 }
