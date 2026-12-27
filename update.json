@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "13.1",
-      "versionCode": 1310,
-      "apk_url": "https://muse.ai/files/1463097270229506/1042059485045155/m4erkc0fy4ndffoz4b6fwlou/gameturbo1310.apk",
-      "sha256": "39258f19d67ee148b14d81428e972443680a7ed512d891bae5db7a9686dd8e47",
+      "versionName": "13.2",
+      "versionCode": 1320,
+      "apk_url": "https://muse.ai/files/1463097270229506/1185847217142665/192spz1ukrcg1ppd5luk0zmj/gameturbo1320.apk",
+      "sha256": "d1c60ff41e26115da15e9c83bb4e881f6e0ce88896c5cf1a6417536547ae615b",
       "size": 558830,
-      "notes": "13.1 Nova evolucao: layouts das 7 abas iguais as referencias (velocimetro Inicio, JOGAR laranja, cards), funcoes mantidas, numeros reais ate 90 Hz."
+      "notes": "13.2 Nova evolucao: 7 abas polidas uma por uma vs referencias, escolher jogo instalado, numeros reais ate 90 Hz."
     },
     "dev": {
-      "versionName": "13.1",
-      "versionCode": 1310,
-      "apk_url": "https://muse.ai/files/1463097270229506/1042059485045155/m4erkc0fy4ndffoz4b6fwlou/gameturbo1310.apk",
-      "sha256": "39258f19d67ee148b14d81428e972443680a7ed512d891bae5db7a9686dd8e47",
+      "versionName": "13.2",
+      "versionCode": 1320,
+      "apk_url": "https://muse.ai/files/1463097270229506/1185847217142665/192spz1ukrcg1ppd5luk0zmj/gameturbo1320.apk",
+      "sha256": "d1c60ff41e26115da15e9c83bb4e881f6e0ce88896c5cf1a6417536547ae615b",
       "size": 558830,
-      "notes": "13.1 Nova evolucao: layouts das 7 abas iguais as referencias (velocimetro Inicio, JOGAR laranja, cards), funcoes mantidas, numeros reais ate 90 Hz."
+      "notes": "13.2 Nova evolucao: 7 abas polidas uma por uma vs referencias, escolher jogo instalado, numeros reais ate 90 Hz."
     }
   }
 }
