@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "12.5",
-      "versionCode": 1250,
-      "apk_url": "https://muse.ai/files/1463097270229506/1205420015323498/q3lgklrniio8kmdcgn9j9fat/gameturbo1250.apk",
-      "sha256": "17534892bc85711c5ac355bbcd2cda1b8a383d7271ecd168f0f044d419436a3a",
-      "size": 546542,
-      "notes": "12.5: Inicio grade igual 4a referencia, grafico desempenho RAM real em movimento, especificacoes aparelho, entrada sem dragao. Rollback da 13.x rejeitada."
+      "versionName": "12.6",
+      "versionCode": 1260,
+      "apk_url": "https://muse.ai/files/1463097270229506/2142120432868935/ty4fhs2dpvafgsbblh14oeot/gameturbo1260.apk",
+      "sha256": "df5b915fc9e9c949cfe7247265f327ecf9ba0e7551fe1c574cd88d1c40f7d11c",
+      "size": 542446,
+      "notes": "12.6: Inicio igual imagem aprovada, sem layout antigo, grafico real movimento, specs reais, entrada sem dragao."
     },
     "dev": {
-      "versionName": "12.5",
-      "versionCode": 1250,
-      "apk_url": "https://muse.ai/files/1463097270229506/1205420015323498/q3lgklrniio8kmdcgn9j9fat/gameturbo1250.apk",
-      "sha256": "17534892bc85711c5ac355bbcd2cda1b8a383d7271ecd168f0f044d419436a3a",
-      "size": 546542,
-      "notes": "12.5: Inicio grade igual 4a referencia, grafico desempenho RAM real em movimento, especificacoes aparelho, entrada sem dragao. Rollback da 13.x rejeitada."
+      "versionName": "12.6",
+      "versionCode": 1260,
+      "apk_url": "https://muse.ai/files/1463097270229506/2142120432868935/ty4fhs2dpvafgsbblh14oeot/gameturbo1260.apk",
+      "sha256": "df5b915fc9e9c949cfe7247265f327ecf9ba0e7551fe1c574cd88d1c40f7d11c",
+      "size": 542446,
+      "notes": "12.6: Inicio igual imagem aprovada, sem layout antigo, grafico real movimento, specs reais, entrada sem dragao."
     }
   }
 }
