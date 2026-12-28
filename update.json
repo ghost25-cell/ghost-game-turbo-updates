@@ -3,20 +3,20 @@
   "package": "br.com.gameturbo.app",
   "channels": {
     "estavel": {
-      "versionName": "13.4",
-      "versionCode": 1340,
-      "apk_url": "https://muse.ai/files/1463097270229506/1954634359236659/lioiiz9a4dt5dypflp0hihku/gameturbo1340.apk",
-      "sha256": "014d0ec44ab6b7af83bb7023968cda9f18cd8aaa71fe58c5ba5c115380ef8e26",
-      "size": 558830,
-      "notes": "13.4: Inicio igual referencia 8.0 - velocimetro grande com Hz real da tela (max 90 no A17), ATIVAR e JOGAR lado a lado, desempenho real sem FPS inventado."
+      "versionName": "12.5",
+      "versionCode": 1250,
+      "apk_url": "https://muse.ai/files/1463097270229506/1205420015323498/q3lgklrniio8kmdcgn9j9fat/gameturbo1250.apk",
+      "sha256": "17534892bc85711c5ac355bbcd2cda1b8a383d7271ecd168f0f044d419436a3a",
+      "size": 546542,
+      "notes": "12.5: Inicio grade igual 4a referencia, grafico desempenho RAM real em movimento, especificacoes aparelho, entrada sem dragao. Rollback da 13.x rejeitada."
     },
     "dev": {
-      "versionName": "13.4",
-      "versionCode": 1340,
-      "apk_url": "https://muse.ai/files/1463097270229506/1954634359236659/lioiiz9a4dt5dypflp0hihku/gameturbo1340.apk",
-      "sha256": "014d0ec44ab6b7af83bb7023968cda9f18cd8aaa71fe58c5ba5c115380ef8e26",
-      "size": 558830,
-      "notes": "13.4: Inicio igual referencia 8.0 - velocimetro grande com Hz real da tela (max 90 no A17), ATIVAR e JOGAR lado a lado, desempenho real sem FPS inventado."
+      "versionName": "12.5",
+      "versionCode": 1250,
+      "apk_url": "https://muse.ai/files/1463097270229506/1205420015323498/q3lgklrniio8kmdcgn9j9fat/gameturbo1250.apk",
+      "sha256": "17534892bc85711c5ac355bbcd2cda1b8a383d7271ecd168f0f044d419436a3a",
+      "size": 546542,
+      "notes": "12.5: Inicio grade igual 4a referencia, grafico desempenho RAM real em movimento, especificacoes aparelho, entrada sem dragao. Rollback da 13.x rejeitada."
     }
   }
 }
